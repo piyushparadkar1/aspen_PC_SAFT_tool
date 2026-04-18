@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+
+# Cache
+.cache/
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plant data files — do NOT commit (proprietary operational data)
+Sara_analysis.xlsx
+extractor_parameters.xlsx
+
+# Aspen simulation files — large binary, not for public repo
+*.apwz
+*.bkp
+
+# Intermediate Aspen result exports (test outputs, not source)
+extract_7*.xlsx
+extact_7*.xlsx
+extracter_*.xlsx
+extract_7comp*.xlsx
+extract_7_component*.xlsx
+
+# Session/boot logs
+*.log
+
+# Templates are INCLUDED (tracked by git) — do not add them to exclusions
+# templates/Sara_analysis_TEMPLATE.xlsx  → tracked
+# templates/extractor_parameters_TEMPLATE.xlsx  → tracked
+
+# Claude Code internal files
+CLAUDE.md
+CLAUDE_CODE_*.md
+CURRENT_STATUS.md
+CLAUDE_CODE_SESSION_PLAN.md
